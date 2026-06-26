@@ -1,0 +1,6 @@
+# 中間生成物（OpenSCAD 出力）。配布確定版は dist/ に置き追跡する。
+/build/
+
+# OS / エディタ
+.DS_Store
+*~
